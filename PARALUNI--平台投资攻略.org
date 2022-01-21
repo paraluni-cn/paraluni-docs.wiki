@@ -1,0 +1,130 @@
+                                                                   *项目简介*
+
+Paraluni 是一个基于币安智能链的“三无”(团队无持币、无ICO、无预挖)的去中心化普惠金融平台。它在全球首次提出并定义了Defi2.0，致力于建立一个合规有序、公平自治、所有人都能参与的良性DeFi生态。
+
+                                                                   *官网进入方式*
+
+PARALUNI官网：paraluni.org，进入方式如下： 
+
+(1)打开“tokenpocket”钱包，确保资产内有入金的 USDT 和 BNB。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/740bbd4c4e289db97739a0c134db044.png]]
+
+(2)点击“发现”，搜索并进入 PARALUNI 官网。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/e4fad7d26d632d62eb429be8ae7add3.png]]
+
+                                                                   *产品介绍*
+
+PARALUNI 项目目前上线的产品有 VIP 理财、高收益理财、低风险理财。
+
+*VIP 理财*:
+是零风险、高收益的稳定币投资，需要持有青铜、白银、黄金、铂金、钻石五个等级中的任一 NFT门票方能进入对应的 VIP 矿池。
+
+用户投入相应量 USDT，根据实时的 TVL 和 APR，产生相应的 T42 奖励。 实际收益=所得的 T42 数量×T42 币价（币价根据市场规律持续波动）。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/85a9cd8fe2a2e6ff24d4e17c15e8bd1.png]]
+（图示 TVL 和 APR 数据不代表实时数据）
+
+各个等级的发行量、价格、投资收益、投资上限一览表如下：
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/5792672b66121298b5b4ae4998cde47.png]]
+
+✳注：此处的投资收益指的是当所有人投资金额都满足投资上限，TVL完全饱和的理想状态下产生的投资收益。由于投资者的不理智性和复杂性，实际的投资收益不是一个精确的数值，而是控制在一定浮动空间的大概数值。
+
+*高收益理财：*
+是指用户将持有某个币种存入资金池内，根据对应的币种实时的 TVL 和 APR，产生相应的 T42 奖励。
+
+由于该处所持有的币种自身有波动性，所以高风险理财存在一定的无常损失。 高收益理财可投入币种如下：
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/ff023fa52fc5e95079424f8465fec85.png]]
+（图示 TVL 和 APR 数据不代表实时数据）
+
+*低风险理财：*
+是一种低风险的稳定币投资，指用户将持有相应币种，存入到资金池内，根据该资金池实时的 TVL 和 APR，产生相应的 T42 奖励。如果不想产生过大的滑点，可以选用波动较小的稳定币进行投资，例如：USDT 或 BUSD。 实际收益=所得的 T42 数量×T42 币价（币价根据市场规律持续波动）。
+
+*建议理财方式：*
+用户可以投资平台中某一个或多个理财产品，赚取 T42 代币。当 T42 代币赚取到较高的数量时，可以提取已投产品中的 T42 收益，投入到未参投的资金池中，多渠道同时赚取 T42 收益，实现收益最大化。
+
+*PARALUNI 赎回的创新点：*
+
+传统的 DeFi 平台用 A 币投资，赚取 B 币收益，最后提取 B 币收益，赎回 A 币，如果用户只想持有 A 币，还需要将 B 币兑换成 A 币，过程繁琐，手续费繁杂。
+而 Paraluni 平台直接将提取收益和兑换的手续合二为一，在 Paraluni 用 A 币投资，赚取 B 币收益，如果用户只想持有 B 币或者其他 C 币，可直接在赎回页面选择平台支持的币种，精简了用户的操作过程，减少手续费。
+
+*VIP 理财入金操作流程*
+
+（1）未有 NFT 门票：进入 PARALUNI 官网，点击购买 NFT 门票的 banner（图 1），进入购买页面（图 2），进行购买以及查看剩余发行量。购买后可以点击“我的”查看。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/7b0b2fc93f505c37266b1cffc107873.png]]
+
+（2）已有 NFT 门票：进入 PARALUNI 官网后，根据自己所持有的 NFT 门票点击对应的矿池图标，进行激活（以青铜 NFT 为例），先激活门票使用，再激活理财权限，到达图4页面(右下）则为激活成功，输入购买数量（存入的 USDT)。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/660c3518ffb7ec9afe1d073b850f807.png]]
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/5d9d3e3bb2998165e0ba716e699d995.png]]
+
+（3）进入“交易详情”，确认信息无误后点击“确认购买”和“确认支付”，出现图3则为交易成功。
+
+✳注：平台中所有需要“确认支付”的界面，请确认矿工费是否生成，若数值为 0，则需等待矿工费生成后再确认支付，否则将无法成功交易。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/ac67f77cfc3cffda2c3ce6bd75963c2.png]]
+
+（4）点击“我的持仓”，就能查看当前持仓和当前收益。如果要提取收益，直接点击 “提取收益”即可。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/f7bc53af63d52037dd7e7becf12d45a.png]]
+
+
+*关于高收益理财和低风险理财产生无常损失的提示*
+
+   *  Paraluni属于去中心化平台，去中心化平台中的流动性提供者 (Liquidity Provider) 会自动同时成为买方及卖方，一旦有人发起交易，价格就会随之变化，连同改变池内的持仓。此时，由于网络问题、市场波动、交易流通性差、投资者情绪等原因，导致滑点波动，从而产生一部分的无常损失。
+
+   * 在Paraluni平台的高收益理财和低风险理财中，投资者的入金金额和入金币种都会产生一定的滑点波动。
+  
+   * 如果用户的入金币种本身具有较大的波动性，则可能会导致滑点过大。
+
+   * 如果用户入金金额过大，也会导致滑点变大。为保障用户的资金安全，当交易滑点超过20%，平台会发出红色警报进行风险提示，建议用户适当减少入金、控制风险。
+
+*高收益理财入金操作流程*
+
+（1）进入 paraluni 官网后，点击“更多”（图 1）查看所有币对（图 2），根据 TVL 和 APR 选择自己要存入的币种，例如：T42。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/f8f660f1ae69861e4865b6ec99bd7db.png]]
+
+（2）进入存入页面，用户可以选择相应的币种（图 1），亦可用任意币种购买任意双 币产品（图 2），但可能会造成更大的滑点。当用户输入的存入数量会导致交易滑点超过20%时，为了保障用户的资金安全和风险控制，平台会进行风险提示，建议用户适当减少投资金额后再进行投资。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/6264b0c37781217c7c19e50fc96f36c.png]]
+
+*低风险理财入金操作流程*
+
+（1）进入 PARALUNI 官网后，点击“低风险理财”。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/5aaaae441967213485f598fcb4ae8d0.png]]
+
+（2）进入投资页面（图1），点击圆圈处选择买入币种，目前支持 USDT、BUSD、BNB、T42、BTCB、ETH、CAKE、BSW 买入，输入“买入数量”，购买后可在“我的持仓”查看收益和提取收益。 
+
+✳注：如果不想产生过大的滑点，可以选用波动较小的稳定币进行投资，例如：USDT 或 BUSD。
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/a6359de576b90acea3d7ee840f42091.png]]
+
+*出金操作流程*
+
+*步骤：提取收益→TP 钱包→币安“现货账户”→币安“资金账户”→银行卡*
+
+（1）打开 Paraluni 的官网，提取收益之后，点击“交易”，将 T42 兑换成 USDT，此处 要注意查看 T42 的成熟度手续费（图 1）。出现交易详情后，确认钱包地址是否有误以及矿工费是否生成，点击“确认支付”
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/a09c5a0b6a0a769cba29dd1f30c2e52.png]]
+
+（2）返回钱包确认是否到账，到账后打开币安，点击“资金”中的现货账户，点击充值，选择 USDT 进行充值，主网选择 BSC（BEP20），到达图 4 复制钱包地址。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/86fe9c24d68a5f83f84cd4e7ea954eb.png]]
+
+（3）进入 TP 钱包点击“转账”，输入地址和转账数量，确认无误后点击确认，返回币安现货钱包等待到账（一般需要 2-3 分钟，刷新一下）
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/096c63db05eba6939c98a021c18c95a.png]]
+
+（4）确认资金到达现货账户后，点击划转，将资金划转到资金账户。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/d51f57047ccd1344c404975364c56eb.png]]
+
+（5）划转完成后，回到主页，点击快捷买币—C2C—我要卖，输入售卖数量，检查无误后，点击确认出售，如还未绑定银行卡，可以点击下方“添加收款方式”，完成以上步骤，等待到账即可。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/b4c3e643c05ebaf9f6f1f6e6a67f32e.png]]
