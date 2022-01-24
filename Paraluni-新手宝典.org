@@ -1,1 +1,213 @@
                                                       *Paraluni 新手宝典*
+
+                                                    *项目整体参与指引流程*
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/73b2c39e802a6e9f27319280be12388.png]]
+
+*VPN act ivated*
+
+Vpn activation address：http://140.238.16.175/help/help.html；
+
+                                                *苹 果 海 外 ID 注 册 教 程*
+
+1.使用苹果手机自带的浏览器，打开 http://appleid.apple.com，点击 “创建你的 Apple ID”，进入注册新 Apple ID 的页面，填写相关信息： 地区必须被选为[美国]；电子邮件和
+手机号码应有效且正在使用中。 后续会通过邮箱和手机号进行身份验证，全部填写完毕后点击“继续”。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/2c96800ec8e52a514a2df6a283d0b9e.png]]
+
+2、邮箱和手机号将会陆续收到 6 位数字的验证码，按照提示输入验证码，海外 Apple ID 就注册成功了。
+
+3、进入 App Store，点击右上角头像，登录刚刚注册的海外 ID 账户;
+
+*注：请使用本人注册的海外 ID 账户进行登录下载；请勿使用他人账户；请勿泄漏账户名称及账户密码，谨防诈骗。*
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/0fb38486a038051429a4c0582f0d003.png]]
+
+4、由于是新的 ID，会出现所示的提示，点击【检查】，勾选【同意】， 即可进入下一步；
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/0001996a38cb54cb49b48da305c9aa2.png]]
+
+5、按照下图所示填写相关信息，填写完成后点击【下一页】；
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/4f924bbf04eb67931ee0e4268afab72.png]]
+
+                                                      *币 安 下 载 教 程 指 引*
+
+1、
+*苹果手机*
+用注册号的海外 id 账号登录后，直接搜索“币安”，点击下载即可；或者扫描以下二维码直接安装。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/8cff52853aa4da091db8a5f1be3e3fb.png]]
+
+2、
+*安卓手机*
+直接打开 vpn，同时用谷歌浏览器搜索应用商店，然后点击安装；但为了操作简便，建议安卓手机直接扫描安装码，下载安装。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/cfc09c5041fe9f8fcc4778dbc5164fadfd77de28/anzhuo/1b7c0a95438e951525f8d2bdd1a1202.png]]
+
+                                                      *币 安 注 册 教 程 指 引*
+
+1、账号注册前，打开 vpn，选择注册地非中国，邮箱不建议使用 qq 邮箱。填入推荐人id，点击下一步
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/3da4279805713705d1e9053b96a446d.png]]
+
+2、系统随即发送一封含验证信息的邮件到您的邮箱，点击验证邮箱，激活成功后跳转至登陆页面。请输入账号密码登录账号。
+
+3、拿到账号之后需要登录币安的官网，方法是打开 vpn，进入币安官网。
+
+4、登陆帐户后，在用户中心页，找到谷歌验证板块，点击启用。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/a43609c1d47534c6f1ae7e1bc3bf78f.png]]
+
+5、根据手机系统进行以下操作：扫码下载谷歌验证器 APP，使用验证器扫描二维码/手动输入密钥，建议备份密钥，输入登录密码和 6 位谷歌验证码，点击提交即可。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/79f574f33004ba27c3ce4725e35df98.png]]
+
+                                                            *币 安 验 证 教 程*
+
+在币安上需要通过双重认证，才能正常交易，建议主动进行验证。
+
+1. 登录币安，选择“我的”，找到“安全”，点击谷歌验证器。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/e8fb04a10b2844590b83a6ecba1ea0e.png]]
+
+2. 先点击下载币安验证器，下载完成后点击“绑定”，观看教程后页面 上会出现一个二维码和一串字母，将字母串复制或记录下来，点击字母串 下面的“绑定”按钮，会出现让您输入邮箱验证码、币安验证器验证码的 页面。此时请您先将邮箱验证码先输入。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/844ae896996787e003d085ba45185ae.png]]
+
+3.此时打开币安验证器的“输入密钥”，将字母串输入，服务选择“谷歌”。 确定后，页面会出现六位数的验证码，将六位数验证码输入到币安中，即可。（注意：币安验证器的验证码十秒
+钟一变，手速一定要快！）
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/c1dcd06731e69db4ee494828ffc7c4a.png]]
+
+                                                        *币 安 充 值 使 用 教 程*
+
+1、登录币安，选择资金栏，选择顶部资金账户，点击 c2c，进行 usdt 的直接购买。 按照目前单价进行输入。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/e2c0b66e25195c5920203cc069659f6.png]]
+
+2、将“资金账户”的资金转到“现货账户”
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/b602120b114945ac3c37ffcada29d18.png]]
+
+                                                        *币 安 如 何 联 系 客 服*
+
+1、选择左上角点击头像
+
+2、点击在线客服
+
+3、可以直接以聊天形式沟通或者选择问题进行解答
+
+*4、在币安遇到任何问题都可以咨询客服*
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/8ed247a0589d5428b1c33232a952941.png]]
+
+                                                    *MathWallet5 钱包（麦子）教程*
+
+                                              *MathWallet5 钱 包 下 载 教 程 指 引*
+
+1、
+*苹果手机*
+用注册号的海外 id 账号登录后，直接搜索“MathWallet5”， 点击下载即可。
+
+2、
+*安卓手机*
+直接打开 vpn，复制“mathwallet.org”到浏览器，下载安装，如图。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/14f72f9ec590ce9bc3c6fb9fec40e1b.png]]
+
+                                            *MathWallet5 钱 包 注 册 教 程 指 引*
+
+1.打开之后，将语言切换成简体中文。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/f9c45e63cac254651ce969d159a7d9d.png]]
+
+2.回到主页，点击“BSC”，创建 BSC 钱包，钱包名字和密码等（图 3） 按自己意愿设置即可，请牢记！
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/2496494318bdb95210be7e9474cbda9.png]]
+
+3.完成以上几步之后，页面会出现 12 个助记词（英文单词），
+
+*请用物理方式（手写）务必抄写助记词 ！！！截图或者复制到其他平台都会有私钥泄露的风险！！！*
+
+4.抄写好助记词之后，BSC 链的钱包就创建好了，此时回到主页，将 USDT 添加到资产里面。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/7cf8e8d4c7b153f6757412f7b05e459.png]]
+
+                                                       *如 何 进 入 Paraluni 平 台*
+
+点击首页的“发现”（红框处），点击“搜索”，输入“Paraluni.org”， 点击确认，即可。（如需复制地址，点击图一蓝框处）
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/d0c43861eaa67d00e8cedbb3ceef964.png]]
+
+                                                         *Tokenpocket 钱包下载教程*
+
+                                                      *tokenpocket 钱 包 下 载 教 程 指 引*
+
+1、
+ *苹果手机*
+用注册号的海外 id 账号登录后，直接搜索“Token pocket”， 点击下载即可；或者扫描以下二维码直接安装。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/8fe52e533ce1399d82238f5688557fd.png]]
+
+2、 
+*安卓手机*
+直接打开 vpn，同时用谷歌浏览器搜索应用商店，然后点击安装；但为了操作简便，建议安卓手机直接扫描安装码，下载安装。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/cfc09c5041fe9f8fcc4778dbc5164fadfd77de28/anzhuo/695dae6702e1c3bbad215c28571e661.png]]
+
+                                                     *Token pocket 钱 包 注 册 教 程 指 引*
+
+1.打开 app，点击【“我没有钱包”】进入建立一个新的钱包
+
+*请务必抄写助记词 ！*
+
+*请务必抄写助记词 ！*
+
+*请务必抄写助记词 ！*
+
+*【助记词注意事项】*
+
+ * 尽量用物理介质备份，比如用笔抄到纸上，存放在自己容易想起且隐秘的地方。不要用手机截图存入相册或者存放在互联网上，也不要通过网络传输，以防被黑客窃取。更不建议用
+ U盘等硬盘存储，因为 U 盘很有可能受损、甚至中病毒。
+ 
+ * 要多次验证备份的助记词是否正确，因为一旦抄错一两个单词，将对后续找回正确的助记词带来巨大的困难。
+
+ * 要妥善保管好你所备份的助记词，一是不要被盗，二是要做好防丢措施。
+
+2.选择创建钱包种类
+
+如下图，这个 APP 能创建很多种币的钱包，点 1 位置身份钱包去创建钱 包，就能一次性创建所有的钱包了。包括我们经常用到的以太坊、波场、 火币生态链、币安智能链钱包。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/88c99d78bf177bfa9689dca8a6f5d04.png]]
+
+3.切换钱包到 BSC 链
+
+比如当前我在 ETH 钱包状态下，要切换到币安智能链 BSC 钱包 步骤：先点左上角 1 位置，在显示出来的币种里选择(2 位置)币安智能链 BSC，然后就可以点右侧的 BSC-HD 进入了。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/fd15da8562e239c67816ad430f805a5.png]]
+
+4.在 BSC 钱包里添加 USDT
+
+如下图所示，在资产页面点击+号（图 1），然后在热门代币里找 USDT 点 +号（图 2），USDT-BSC 就添加到钱包了，返回后，点击收款按钮（图 3）。
+
+（注：由于交易需要支付一定的手续费，故在购买完 USDT 后，需要购买一定的 BNB 供手续费扣除。若购买 1000USDT，建议花费 20USDT 去购 买 BNB。）
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/3e4d7225e0e1557142877039af5552c.png]]
+
+复制收款链接 将收款链接粘贴到币安里的提币地址（下面有币安详细介 绍），将币安里的 BNB 转到 token pocket 钱包。
+
+再次点收款，复制收款链接，将在币安购买的 USDT 转到 token pocket 钱包。
+
+*重点提示：先转 BNB，再转 USDT (TP 钱包里所有交易需要手续费，所以需要先转 BNB 到钱包，才能保证后续的交易。)*
+
+                                            *如 何 在 TP 钱 包 进 入 Paraluni 平 台 购 买 NFT*
+
+1、首先确认币安智能链钱包 usdt 在 1000 美金以上，建议是 1050 美 金，因为后续也有交易手续费的扣除。
+
+2、在 tp 钱包的“发现”栏，顶部输入 nft 购买链接，https://paraluni.org， 点击进去之后，点击右上角“连接钱包，”页面会自动关联客户的币安智能链钱包地址，关联绑定好之
+
+后，就可以直接选择 nft 直接购买。
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/f968cb7073494b22df9ad8947b6b48c.png]]
+
