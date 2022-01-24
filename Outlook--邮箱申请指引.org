@@ -1,0 +1,19 @@
+                                                           *Outlook邮箱申请指引*
+
+*邮箱注册进入端口*
+
+1、安 卓 手机端有 两 种 进入方式：第一种下载 邮 箱 客 户 端，进入邮箱 账号 申请即可。
+（如果觉得下载比较 麻烦，也可以用下面第二种方式）
+
+2、 苹果手机端由于相对比较麻烦，推荐直接输入注册 链接 （推荐谷歌浏览器）：
+
+https://signup.live.com/signup?wa=wsignin1.0&rpsnv=13&ct=1639099351&rver=7.0.6737.0&wp=MBI_SSL&wreply=https%3a%2f%2foutlook.live.com%2fowa%2f0%2f%3fstate%3d1%26redirectTo%3daHR0cHM6Ly9vdXRsb29rLmxpdmUuY29tL21haWwvMC9pbmJveC8%26RpsCsrfState%3dc401b433-e488-c476-051f-86436d2b8734&id=292841&aadredir=1&whr=outlook.com&CBCXT=out&lw=1&fl=dob%2cflname%2cwld&cobrandid=90015&contextid=3D5662D1B7DE9681&bk=1639099351&uiflavor=web&lic=1&mkt=ZH-TW&lc=1028&uaid=3abe947f7fa14960b5ed0d13c43716c7
+
+*Out look 邮 箱 注 册 流 程 指 引*
+
+1、打开（谷歌）浏览器输入链接，跳转到创建账号页面，点击下一步。接下来开始设置邮箱密码及一系列认证即可。 
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/1795e9f4ad08198710d4b5b356286225e910378b/BBBB/77550cd3b176ed1f471ffbfa5051010.png]]
+
+2、注册邮箱优先建议用谷歌浏览器，这个流程一般在 3 分钟左右即可操作完毕！
+
