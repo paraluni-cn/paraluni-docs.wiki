@@ -156,7 +156,9 @@ A：购买Paraluni NFT门票进入不同专区，Paraluni NFT门票分为5个级
 
 *Q：Paraluni的NFT门票是什么，可以进行交易吗？*
 
-A：Paraluni的NFT是进入VIP矿池挖矿的门票，也是属于持有者的资产，可以进行交易和赠送，NFT的交易市场预计会在Paraluni平台二期合成资产等功能上线之后开启。
+A：Paraluni的NFT是进入VIP矿池挖矿的门票，也是属于持有者的资产，可以进行交易和赠送，NFT的交易市场预计会在Paraluni
+
+平台二期合成资产等功能上线之后开启。
 
 
 
