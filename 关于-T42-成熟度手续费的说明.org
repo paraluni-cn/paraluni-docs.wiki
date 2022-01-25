@@ -2,6 +2,9 @@
 
 各位投资者：
   
-    你们好！
+    #+BEGIN_QUOTE
+你们好！
+#+END_QUOTE
+
 
      
