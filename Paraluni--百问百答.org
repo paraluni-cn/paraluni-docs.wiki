@@ -503,8 +503,7 @@ A：人民币→USDT兑换路径：
 1.打开“币安”app
 
 2.点击“充值”
-
-       [[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/17b34b5eef2deb19d69c180f9e5ad02198b041c6/BBBB/36c65e95f4ada2a64630ddb3f232bd4.png]]
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/17b34b5eef2deb19d69c180f9e5ad02198b041c6/BBBB/36c65e95f4ada2a64630ddb3f232bd4.png]]
 
 3.选择数字货币中的“USDT”
 [[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/17b34b5eef2deb19d69c180f9e5ad02198b041c6/BBBB/56fd8425723b34d49c40c31bb421b4e.png]]
