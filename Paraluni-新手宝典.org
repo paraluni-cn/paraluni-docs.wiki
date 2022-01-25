@@ -206,7 +206,6 @@ Vpn activation address：http://140.238.16.175/help/help.html；
 1、首先确认币安智能链钱包 usdt 在 1000 美金以上，建议是 1050 美 金，因为后续也有交易手续费的扣除。
 
 2、在 tp 钱包的“发现”栏，顶部输入 nft 购买链接，https://paraluni.org， 点击进去之后，点击右上角“连接钱包，”页面会自动关联客户的币安智能链钱包地址，关联绑定好之
-
 后，就可以直接选择 nft 直接购买。
 
 [[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/f968cb7073494b22df9ad8947b6b48c.png]]
