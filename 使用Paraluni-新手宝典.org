@@ -10,26 +10,47 @@ Vpn activation address：http://140.238.16.175/help/help.html；
 
                                                 *苹 果 海 外 ID 注 册 教 程*
 
-1.使用苹果手机自带的浏览器，打开 http://appleid.apple.com，点击 “创建你的 Apple ID”，进入注册新 Apple ID 的页面，填写相关信息： 地区必须被选为[美国]；电子邮件和
-手机号码应有效且正在使用中。 后续会通过邮箱和手机号进行身份验证，全部填写完毕后点击“继续”。
+1.使用苹果手机自带的浏览器，打开 http://appleid.apple.com，如下图，点击右上角
 
-[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/2c96800ec8e52a514a2df6a283d0b9e.png]]
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/b9ad2db6b9636854550975a075875be800276c10/anzhuo/09e0a93ee1904304d4f41255f9b5b7d.png]]
 
-2、邮箱和手机号将会陆续收到 6 位数字的验证码，按照提示输入验证码，海外 Apple ID 就注册成功了。
+2、在下拉框中选择“创建您的 Apple ID”；
 
-3、进入 App Store，点击右上角头像，登录刚刚注册的海外 ID 账户;
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/b9ad2db6b9636854550975a075875be800276c10/anzhuo/24dd691274e50f36d2f934c2caa9d42.png]]
 
-*注：请使用本人注册的海外 ID 账户进行登录下载；请勿使用他人账户；请勿泄漏账户名称及账户密码，谨防诈骗。*
+3、进入创建页面，填写相关信息，如下图，填写后点击“继续”。红框处请按照本指南填写，邮箱建议使用 Gmail 或者 outlook；
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/b9ad2db6b9636854550975a075875be800276c10/anzhuo/6f79d098f3ab82f89e8a62c1ce796c5.jpg]]
+
+4、完成上一步之后，将切换至验证手机号码和邮箱的页面，请登录你注册时填写的邮箱，将验证码准确的填入；
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/b9ad2db6b9636854550975a075875be800276c10/anzhuo/82eb50091283088580f93246a9d06bc.png]]
+
+5、进入 App Store，点击右上角头像，登录刚刚注册的海外 ID 账户;
+
+ * *注：请使用本人注册的海外 ID 账户进行登录下载；请勿使用他人账户；请勿泄漏账户名称及账户密码，谨防诈骗。*
 
 [[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/0fb38486a038051429a4c0582f0d003.png]]
 
-4、由于是新的 ID，会出现所示的提示，点击【检查】，勾选【同意】， 即可进入下一步；
+ 6、如果你已经有了国内的 Apple ID，将会出现图一的页面，此时你只需往下滑至底部，点击“退出登录”（图二）；
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/b9ad2db6b9636854550975a075875be800276c10/anzhuo/f9f1a68bc880bd81efbec1d7af8bc49.jpg]]
+
+7、退出登录后，进入登录页面，输入刚才注册海外 ID 的邮箱和密码， 点击登录，出现图二，点击“取消”；
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/b9ad2db6b9636854550975a075875be800276c10/anzhuo/679102eed6f5b47ad29e63f2caa1fdb.png]]
+
+8、由于是新的 ID，会出现所示的提示，点击【检查】，勾选【同意】， 即可进入下一步；
 
 [[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/0001996a38cb54cb49b48da305c9aa2.png]]
 
-5、按照下图所示填写相关信息，填写完成后点击【下一页】；
+9、按照下图所示填写相关信息，填写完成后点击【下一页】；
 
 [[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/d53ba80b72f6c511ec38c33aecdd85f9d764b531/xinshou/4f924bbf04eb67931ee0e4268afab72.png]]
+
+10、出现以下页面，就可以去 APP store 下载软件了
+
+[[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/b9ad2db6b9636854550975a075875be800276c10/anzhuo/a1d5879f9045216e37913ed9f27071b.png]]
 
                                                       *币 安 下 载 教 程 指 引*
 
