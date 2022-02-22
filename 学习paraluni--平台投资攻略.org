@@ -14,7 +14,7 @@ PARALUNI官网：paraluni.org，进入方式如下：
 
 [[https://raw.githubusercontent.com/paraluni-cn/paraluni-docs/3d4c7ed20b435050d2a6517ba723f40e0f879ca9/img/e4fad7d26d632d62eb429be8ae7add3.png]]
 
- *** *产品介绍*
+*** *产品介绍*
 
 PARALUNI 项目目前上线的产品有 VIP 理财、高收益理财、低风险理财。
 
